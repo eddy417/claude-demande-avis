@@ -98,6 +98,11 @@ Demande-lui d'ouvrir un brouillon dans Gmail, de **cliquer sur chaque lien d'avi
 
 ## Étape 6 : créer la tâche planifiée
 
+**Crée cette tâche seulement si elle sert.** S'il ne l'a pas déjà dit, demande-lui : « Voulez-vous que je repère tout seul chaque semaine les ventes signées pour préparer les demandes d'avis ? Sinon, vous me dites « demande un avis à … » après chaque acte. » (oui)
+
+- S'il dit non : **ne crée aucune tâche**. Dis-lui que il écrit « demande un avis à [nom] » après chaque acte, et passe à l'étape suivante.
+- S'il dit oui : crée-la comme ci-dessous. Avant de la créer, regarde dans ses tâches planifiées (**Cowork → Planifiés**) s'il en existe déjà une pour cet outil, par exemple après une réinstallation : si oui, mets-la à jour au lieu d'en créer une deuxième.
+
 Crée une tâche planifiée avec ton outil de planification. Si tu n'en as pas, guide-le dans l'app : **Cowork → Planifiés → Nouvelle tâche**, ou la commande `/schedule`.
 
 - **Nom :** Demandes d'avis
@@ -110,7 +115,7 @@ S'il a choisi l'envoi direct : au premier envoi, Claude lui demandera l'autorisa
 ## Étape 7 : conclure
 
 Termine par un message court :
-- chaque vendredi à [heure], les demandes d'avis des actes signés sont [en brouillon / envoyées] ; il reçoit un récapitulatif seulement s'il y a quelque chose ;
+- s'il a voulu la tâche : chaque vendredi à [heure], les demandes d'avis des actes signés sont [en brouillon / envoyées] ; il reçoit un récapitulatif seulement s'il y a quelque chose ;
 - « demande un avis à M. et Mme Roux » : pour un client précis, à tout moment ;
 - Claude ne redemande jamais un avis à la même personne : la trace est dans sa `Liste chaude` (colonne « Dernier message » et « Notes ») ; il ne doit pas l'effacer ;
 - s'il ne l'a pas encore, proposer d'ajouter à son profil ses liens d'avis et le lien de **Mon fichier immobilier** (section « Mes fichiers ») ;
